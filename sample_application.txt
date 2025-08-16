@@ -1,0 +1,17 @@
+Insurance Application Form
+
+Customer Information:
+First Name: Jane
+Last Name: Doe
+Date of Birth: 1991-05-15
+Address: 456 Oak St, Anytown
+
+Vehicle Information:
+VIN: 5J8020S68N3004457
+Year: 2024
+Make: Honda
+Model: Accord
+
+Coverage Selection:
+Liability: Yes
+Collision: Yes
